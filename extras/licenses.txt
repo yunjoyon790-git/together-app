@@ -792,3 +792,15 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+==== Hwatu_overview.svg (맞고의 화투 앞면 48장, hwatu/*.webp) CC BY-SA 4.0
+
+Hwatu card faces by Marcus Richert, based on Hanafuda graphics by Louie Mantia, Jr.
+https://commons.wikimedia.org/wiki/File:Hwatu_overview.svg
+Split into single cards and modified by Yacht Dice project
+https://github.com/LeeJung-Heon/yacht-dice-hwatu
+Changes made for this app: redrawn as 288x450 WebP pictures with fewer colors.
+These pictures (hwatu/*.webp), including the changes, are licensed under
+Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
