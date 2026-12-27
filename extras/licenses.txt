@@ -804,3 +804,12 @@ Changes made for this app: redrawn as 288x450 WebP pictures with fewer colors.
 These pictures (hwatu/*.webp), including the changes, are licensed under
 Creative Commons Attribution-ShareAlike 4.0 International.
 https://creativecommons.org/licenses/by-sa/4.0/
+
+
+==== Matgo voices (맞고의 외치는 목소리, matgo/*.mp3)
+
+These short calls are machine generated speech, not a recording of a person.
+Generated with Supertonic 3 by Supertone Inc. (preset voices F1 and M1),
+https://huggingface.co/Supertone/supertonic-3
+The model is under the BigScience Open RAIL-M license; the licensor claims no rights in its output.
+Changes made for this app: trimmed, level adjusted and encoded as MP3.
